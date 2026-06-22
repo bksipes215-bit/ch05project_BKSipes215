@@ -1,0 +1,49 @@
+/*
+Name: Bailey Sipes
+Date: 06/22/2026
+*/
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style-type: none;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+}
+
+form {
+    max-width: 400px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+.required {
+    border: 2px solid gold;
+}
+
+.invalid-email {
+    border: 2px solid red;
+}
+
+#submitBtn {
+    width: auto;
+    cursor: pointer;
+}

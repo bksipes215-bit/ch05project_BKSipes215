@@ -1,0 +1,62 @@
+<!--
+Name: Bailey Sipes
+Date: 06/22/2026
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validating HTML Forms with JavaScript</title>
+
+    <link rel="stylesheet" href="styles/main.css">
+    <script src="scripts/form-validation.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Validating HTML Forms with JavaScript</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <h2>Contact Form</h2>
+
+        <form id="contactForm">
+
+            <label for="name">Name:</label>
+            <input type="text" id="name" class="required">
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" class="required">
+
+            <label for="department">Department:</label>
+            <select id="department" class="required">
+                <option value="">Select One</option>
+                <option value="sales">Sales</option>
+                <option value="support">Support</option>
+                <option value="billing">Billing</option>
+            </select>
+
+            <input type="button" id="submitBtn" value="Submit">
+
+        </form>
+
+        <p>
+            Missing Required Fields:
+            <span id="missing-count">0</span>
+        </p>
+
+    </main>
+
+</body>
+</html>
